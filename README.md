@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/innerstrengthhhhh-star/iniciarfluxo">
-    <img src="imagens/projeto.png" alt="Projeto em destaque: Edição de Vídeo com IA" width="100%">
+    <img src="imagens/projeto2.png" alt="Projeto em destaque: Edição de Vídeo com IA" width="100%">
   </a>
 </p>
 
