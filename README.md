@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="imagens/noite.svg" alt="shiinyy, edição de vídeo e IA" width="100%">
+  <img src="imagens/noite2.svg" alt="shiinyy" width="100%">
 </p>
 
 <p align="center">
